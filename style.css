@@ -1,44 +1,43 @@
-* {
+*{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 body, html {
     width: 100vw;
     height: 100vh;
-    overflow: hidden; 
+    overflow:hidden;
     background-color: #ffffff;
 }
 
-/* --- Navigation Bar --- */
 .navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    width: 100vw;
+    width: 100%;
     height: 15vh;
-    padding: 0 6vw;
     background-color: #fafafa;
+    padding: 0 6%;
 }
 
 .logo {
-    font-size: 2.5vw;
+    font-size: 50px;
     font-weight: 700;
     color: #4a5665;
 }
 
-.nav-links {
+.nav-links{
     display: flex;
     list-style: none;
-    gap: 4vw;
+    gap: 50px;
 }
 
 .nav-links li a {
     text-decoration: none;
     color: #929ca7;
-    font-size: 1.1vw;
+    font-size: 20px;
     font-weight: 500;
     display: inline-block;
     transition-duration: 500ms;
@@ -49,80 +48,74 @@ body, html {
     transform: scale(1.2);
 }
 
-.user-name {
-    font-size: 1.2vw;
+.user-name{
+    font-size: 28px;
     font-weight: 700;
     color: #21a5ff;
     background-color: #eaf4ff;
-    padding:2vh 2vw;
-    border-radius: 10%;
+    padding: 20px;
+    border-radius: 16px;
 }
 
-/* --- Hero Section --- */
-.hero {
+.hero{
     display: flex;
-    width: 100vw;
+    width: 100%;
     height: 85vh;
-    padding: 0 10vw;
+    padding: 0 10%;
+    justify-content: center;
+    align-items: center;
 }
 
-/* Left Div Content */
-.hero-left {
+.hero-left{
     display: flex;
     flex-direction: column;
+    align-items: start;
     justify-content: center;
-    align-items: flex-start;
-    width: 50vw;
+    width: 50%;
     height: 100%;
+    gap: 5%;
 }
 
-.hero-left h1 {
-    font-size: 3.5vw;
+.hero-left h1{
+    font-size: 60px;
     color: #485666;
-    line-height: 1.3;
     font-weight: 800;
-    margin-bottom: 2.5vh;
 }
 
-.text-blue {
+.txt-blue{
     color: #21a5ff;
 }
 
-.hero-left p {
-    font-size: 1.2vw;
+.hero-left p{
+    font-size: 20px;
     color: #929ca7;
-    line-height: 1.6;
-    margin-bottom: 4vh;
 }
 
-.button {
+.btn {
     background-color: #21a5ff;
     color: #ffffff;
-    font-size: 1.1vw;
+    font-size: 18px;
     font-weight: 700;
     border: none;
-    border-radius: 1.2vw;
-    padding: 2.5vh 4vw;
-    cursor: pointer;
+    padding: 18px;
+    border-radius: 18px;
     transition-duration: 500ms;
 }
 
-.button:hover{
+.btn:hover{
     background-color: #1a84cc;
-    transform:scale(1.1);
+    transform: scale(1.1);
 }
 
-/* Right Div Content */
-.hero-right {
+.hero-right{
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 50vw;
+    width: 50%;
     height: 100%;
 }
 
-.hero-right img {
-    width: 40vw;
-    max-height: 75vh;
-    object-fit: contain;
+.hero-right img{
+    width: 80%;
+    max-width: 80%;
 }
